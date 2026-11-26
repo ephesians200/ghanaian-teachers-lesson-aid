@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.GhanaianTeachersLessonAid" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Avoids a white flash before the first Compose frame -->
+        <item name="android:windowBackground">#FFF2F5FC</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+</resources>
